@@ -1,2 +1,2 @@
 # Twimba
-Clone twitter on js
+Clone twitter with js

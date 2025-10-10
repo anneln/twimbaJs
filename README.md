@@ -11,7 +11,8 @@ This is a solo project to clone twitter and Scrimba
 
 ## technical requirements
 
-- [x] use data attributes
+- [x] Use data attributes
+- [x] Save to local storage
 - [x] Use CDN for add icons
 - [x] Use CDN for generate UUiDs
 - [x] Deploy the project using Netlify and Github
